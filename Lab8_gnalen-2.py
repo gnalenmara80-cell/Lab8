@@ -23,3 +23,7 @@ while True:
     if len(upc) != 12 or not upc.isdigit():
         print("Error: UPC must be 12 digits and contain only numbers.\n")
         continue
+    first_eleven = upc[:11]
+    provided_digit = upc[11]
+    print(f"\nThe first 11 digits are:  '{first_eleven}'")
+    print(f"The provided check digit is: '{provided_digit}'\n")
