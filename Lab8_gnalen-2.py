@@ -20,3 +20,6 @@ while True:
         total = odd_sum + even_sum
         check_digit = (10 - (total % 10)) % 10
         return check_digit
+    if len(upc) != 12 or not upc.isdigit():
+        print("Error: UPC must be 12 digits and contain only numbers.\n")
+        continue
