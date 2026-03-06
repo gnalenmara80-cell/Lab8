@@ -8,5 +8,15 @@ Starter code: No external starter code was used
 Date: 03/06/2026
 
 """
+
 while True:
     upc = input("Enter a 12 digit UPC code: ")
+
+    def find_UPC(first_eleven):
+        """this code calculates and returns the UPC and check digit for the first 11 digits"""
+        odd_sum = sum(int(first_eleven[i]) for i in range(0, 11, 2))
+        odd_sum *= 3
+        even_sum = sum(int(first_eleven[i]) for i in range(1, 11, 2))
+        total = odd_sum + even_sum
+        check_digit = (10 - (total % 10)) % 10
+        return check_digit
