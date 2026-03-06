@@ -27,3 +27,11 @@ while True:
     provided_digit = upc[11]
     print(f"\nThe first 11 digits are:  '{first_eleven}'")
     print(f"The provided check digit is: '{provided_digit}'\n")
+    print("calculating...")
+    expected_digit = find_UPC(first_eleven)
+    print(f"The expected check digit is:{expected_digit}.\n")
+    if expected_digit == int(provided_digit):
+        print ("This is a valid UPC code.\n")
+    else:
+        print("This is an invalid UPC code.\n")
+        break
